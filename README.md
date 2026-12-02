@@ -97,7 +97,7 @@ An interactive Tableau dashboard was developed to visualize customer shopping be
 
 [View Interactive Tableau Dashboard](https://public.tableau.com:9443/views/CustomerShoppingBehaviorDashboardJaneDSa/Dashboard1?:language=en-US&:display_count=n)
 
-![Tableau Dashboard](visualizations/dashboard.png)
+[Tableau Dashboard](visualizations/dashboard.png)
 
 ## 💡 Key Findings
 
